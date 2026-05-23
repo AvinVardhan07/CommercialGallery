@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happie Hub | Luxury Gallery</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        stone: {
+                            50: '#fcfcfb',  // Soft linen white
+                            100: '#fafaf9', // Pristine porcelain white
+                            200: '#eae7e1', // Elegant light border cream
+                            300: '#dbd7cb',
+                            400: '#a39f91',
+                            800: '#403e3a', // Smooth warm charcoal
+                            950: '#1c1b1a', // Rich elegant black
+                        },
+                        brand: {
+                            600: '#0d9488', // Premium Emerald Teal
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fafaf9;
+        }
+        /* Custom image zoom hover transition */
+        .zoom-img-container img {
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform;
+        }
+        .zoom-img-container:hover img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body class="text-stone-800 min-h-screen flex flex-col antialiased selection:bg-stone-800 selection:text-stone-50 overflow-x-hidden">
+
+    <!-- ELEGANT MINIMAL HEADER -->
+    <header class="py-12 text-center max-w-6xl mx-auto w-full px-4 border-b border-stone-200">
+        <h1 class="text-3xl font-black tracking-[0.2em] text-stone-950 uppercase">HAPPIE HUB</h1>
+        <p class="text-[9px] tracking-[0.3em] text-stone-400 uppercase mt-2">LUXURY COLIVING & PG</p>
+        
+        <!-- Address Details -->
+        <p class="text-[11px] text-stone-500 max-w-2xl mx-auto mt-4 leading-relaxed font-light">
+            SY. 78-93, Raja, PT. 395, Park Avenue Colony, Raja Rajeshwara Nagar, Kondapur, Serilingampalle (M), Hyderabad, Telangana 500084
+        </p>
+
+        <!-- Quick Dial / WhatsApp Contact Actions -->
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-6 text-xs font-semibold tracking-wider text-stone-600">
+            <a href="tel:6309587250" class="hover:text-stone-950 flex items-center gap-1.5 transition-colors">
+                <i class="fa-solid fa-phone text-xs text-brand-600"></i> Call Warden (6309587250)
+            </a>
+            <span class="text-stone-200 hidden sm:inline">|</span>
+            <a href="https://wa.me/916309587250?text=Hi!%20I'm%20interested%20in%20Happie%20Hub%20Coliving%20Kondapur." target="_blank" class="hover:text-brand-600 flex items-center gap-1.5 transition-colors">
+                <i class="fab fa-whatsapp text-sm text-emerald-600"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- EVEN, SECTIONALIZED GALLERY -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-12 space-y-16">
+        
+        <!-- SECTION 1: LUXURY SUITES & BEDROOMS -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-4">
+                <span class="text-xs font-bold tracking-widest text-stone-400">I /</span>
+                <h3 class="text-xs font-black uppercase text-stone-800 tracking-[0.15em]">Private Suites & Bedrooms</h3>
+                <div class="h-[1px] bg-stone-200 flex-1"></div>
+            </div>
+
+            <!-- Balanced 3-Column Grid for Rooms -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Photo 0: Double Room -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(0)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.53 AM (2).jpeg" alt="Premium Double Executive Room" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Premium Double Executive Room</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 1: Shared Bedroom -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(1)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.54 AM (3).jpeg" alt="Comfort Shared Bedroom with AC" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Comfort Shared Bedroom with AC</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 2: Deluxe Room Glow -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(2)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.55 AM (1).jpeg" alt="Ambience Glow Deluxe Room" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Ambience Glow Deluxe Room</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 2: LOUNGES & TERRACES -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-4">
+                <span class="text-xs font-bold tracking-widest text-stone-400">II /</span>
+                <h3 class="text-xs font-black uppercase text-stone-800 tracking-[0.15em]">Common Lounges & Spaces</h3>
+                <div class="h-[1px] bg-stone-200 flex-1"></div>
+            </div>
+
+            <!-- Balanced 3-Column Grid for Lounges -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Photo 3: Twilight Terrace Lounge -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(3)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.53 AM (1).jpeg" alt="Twilight Rooftop Sitting Lounge" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Twilight Rooftop Sitting Lounge</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 4: Emerald Starry Lawn -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(4)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.55 AM (2).jpeg" alt="Emerald Starry Terrace Area" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Emerald Starry Terrace Area</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 5: Zen Buddha Entrance -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(5)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.54 AM.jpg" alt="Zen Buddha Entrance Mural Wall" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide">Zen Buddha Entrance Mural Wall</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3: INFRASTRUCTURE & SECURITY -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-4">
+                <span class="text-xs font-bold tracking-widest text-stone-400">III /</span>
+                <h3 class="text-xs font-black uppercase text-stone-800 tracking-[0.15em]">Infrastructure & Protection</h3>
+                <div class="h-[1px] bg-stone-200 flex-1"></div>
+            </div>
+
+            <!-- Balanced 4-Column Grid for Security / Facade -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Photo 6: Exterior Facade -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(6)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.54 AM (1).jpeg" alt="Sri Sai Residency Complex Façade" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide truncate">Sri Sai Complex Façade</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 7: Motorized security dome IP camera -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(7)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.54 AM (2).jpeg" alt="24/7 Motorized CCTV Security Cameras" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide truncate">24/7 CCTV Security</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 8: Traditional lobby corridors -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(8)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.53 AM.jpeg" alt="Corridors (406 - 410 Block)" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide truncate">Corridors (406 - 410 Block)</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+                <!-- Photo 9: Happie Hub lighted signboard -->
+                <div class="group/card bg-white border border-stone-200 p-2.5 rounded-xl smooth-transition hover:-translate-y-1 hover:shadow-md cursor-pointer" onclick="openLightbox(9)">
+                    <div class="zoom-img-container aspect-[4/3] w-full overflow-hidden rounded-lg bg-stone-100">
+                        <img src="WhatsApp Image 2026-05-23 at 10.54.52 AM.jpeg" alt="Night Glow Entrance Signboard" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <h4 class="text-xs font-bold text-stone-800 tracking-wide truncate">Entrance Signboard</h4>
+                        <span class="text-[9px] font-medium text-stone-400 uppercase tracking-widest bg-stone-100 px-2 py-0.5 rounded">View</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CLEAN MINIMAL FOOTER -->
+    <footer class="bg-white border-t border-stone-200 py-12 px-4 text-center text-stone-500 space-y-4">
+        <div class="max-w-4xl mx-auto space-y-2">
+            <h4 class="text-xs font-bold text-stone-800 tracking-[0.1em] uppercase">HAPPIE HUB COLIVING</h4>
+            <p class="text-[11px] text-stone-500 leading-relaxed font-light">
+                SY. 78-93, Raja, PT. 395, Park Avenue Colony, Raja Rajeshwara Nagar, Kondapur, Serilingampalle (M), Hyderabad, Telangana 500084
+            </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold tracking-wide text-stone-600">
+            <a href="tel:6309587250" class="hover:text-stone-900 transition-colors"><i class="fa-solid fa-phone text-brand-600 mr-1.5"></i> Call: 6309587250</a>
+            <span class="text-stone-300 hidden sm:inline">|</span>
+            <a href="tel:9963056111" class="hover:text-stone-900 transition-colors"><i class="fa-solid fa-phone text-brand-600 mr-1.5"></i> Call: 9963056111</a>
+            <span class="text-stone-300 hidden sm:inline">|</span>
+            <a href="https://wa.me/916309587250?text=Hi!%20I'm%20interested%20in%20Happie%20Hub%20Coliving%20Kondapur." target="_blank" class="hover:text-brand-600 transition-colors"><i class="fab fa-whatsapp text-emerald-600 mr-1.5"></i> WhatsApp Chat</a>
+        </div>
+        <p class="text-[9px] text-stone-400 uppercase tracking-widest pt-4">© 2026 Happie Hub. All rights reserved.</p>
+    </footer>
+
+    <!-- MINIMALIST FULL-SCREEN LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-stone-900/98 backdrop-blur-md z-50 flex flex-col items-center justify-center hidden p-4">
+        
+        <!-- Controls Header Bar -->
+        <div class="w-full max-w-4xl flex items-center justify-between text-stone-100 pb-3 mb-4 border-b border-stone-800">
+            <span class="text-xs font-bold tracking-widest uppercase text-stone-400" id="lightbox-category-badge">GALLERY IMAGES</span>
+            <button onclick="closeLightbox()" class="text-stone-400 hover:text-white bg-white/5 hover:bg-white/10 p-2 rounded-full transition-all">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Large Image Area -->
+        <div class="w-full max-w-4xl flex items-center justify-between gap-4 relative">
+            <!-- Left Trigger -->
+            <button onclick="prevSlide()" class="absolute -left-2 sm:-left-6 z-10 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-white flex items-center justify-center transition-all border border-white/10">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <!-- Main view container -->
+            <div class="flex-1 flex items-center justify-center h-[55vh] sm:h-[65vh] overflow-hidden rounded-lg">
+                <img id="lightbox-main-img" src="" alt="" class="max-w-full max-h-full object-contain transition-all duration-300">
+            </div>
+
+            <!-- Right Trigger -->
+            <button onclick="nextSlide()" class="absolute -right-2 sm:-right-6 z-10 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-white flex items-center justify-center transition-all border border-white/10">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Description Board & Direct Actions -->
+        <div class="w-full max-w-4xl text-center space-y-4 mt-6">
+            <div>
+                <h3 id="lightbox-title" class="text-base sm:text-lg font-bold text-white">Title</h3>
+                <p id="lightbox-desc" class="text-xs text-stone-400 max-w-xl mx-auto mt-1">Details...</p>
+            </div>
+
+            <div class="flex justify-center items-center gap-3">
+                <a id="lightbox-wa-btn" href="" target="_blank" class="px-5 py-2.5 bg-stone-100 hover:bg-white text-stone-900 text-xs font-bold rounded-full flex items-center gap-1.5 shadow-sm">
+                    <i class="fab fa-whatsapp"></i> Chat with Warden
+                </a>
+                <a href="tel:6309587250" class="px-5 py-2.5 bg-white/5 hover:bg-white/10 text-white text-xs font-bold rounded-full border border-white/10">
+                    <i class="fa-solid fa-phone"></i> Direct Call
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT IMAGE LOGIC -->
+    <script>
+        // MASTER PHOTOS REGISTRY (Identical to reference version, preserving all indexes)
+        const photosRegistry = [
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.53 AM (2).jpeg",
+                title: "Premium Double Executive Room",
+                category: "rooms",
+                desc: "Equipped with rich walnut furniture, study consoles, comfortable mattress padding, and subtle ambient ceiling lights."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.54 AM (3).jpeg",
+                title: "Comfort Shared Bedroom with AC",
+                category: "rooms",
+                desc: "Features silent split-unit air conditioning, solid study desk chairs, double individual closets, and digital entertainment mounts."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.55 AM (1).jpeg",
+                title: "Ambience Glow Deluxe Room",
+                category: "rooms",
+                desc: "Fitted with majestic twilight-blue ambient spot lighting setups and pristine polished marble floorings."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.53 AM (1).jpeg",
+                title: "Twilight Rooftop Sitting Lounge",
+                category: "lounges",
+                desc: "Comfortable weather-resistant armchairs arranged on green turf grass under calm neon-blue twilight wall lamps."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.55 AM (2).jpeg",
+                title: "Emerald Starry Terrace Area",
+                category: "lounges",
+                desc: "Spacious outdoor sitting setup boasting brilliant emerald star wall backdrops, great for laptop work sessions."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.54 AM.jpeg",
+                title: "Zen Buddha Entrance Mural Wall",
+                category: "lounges",
+                desc: "Enormous high-definition golden Lord Buddha wall sculpture sitting directly in the entrance lobby, welcoming residents."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.54 AM (1).jpeg",
+                title: "Sri Sai Residency Complex Façade",
+                category: "security",
+                desc: "Modern multi-tier building structure featuring spacious safe ground-floor two-wheeler parking lanes."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.54 AM (2).jpeg",
+                title: "24/7 Motorized CCTV Security Cameras",
+                category: "security",
+                desc: "Motorized THINKWILL IP camera units installed along floor lobbies, corridors, and entrance gates for ultimate safety."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.53 AM.jpeg",
+                title: "Corridors (406 - 410 Block)",
+                category: "security",
+                desc: "Traditional rangoli floral mandalas hanging along solid polished wooden door frames and marble-patterned flooring zones."
+            },
+            {
+                src: "WhatsApp Image 2026-05-23 at 10.54.52 AM.jpeg",
+                title: "Night Glow Entrance Signboard",
+                category: "security",
+                desc: "Direct glowing signboard on entry gates listing verified booking hotlines (6309587250, 9963056111) and coliving credentials."
+            }
+        ];
+
+        let activeIndex = 0;
+
+        // FULLSCREEN LIGHTBOX CONTROLLER
+        function openLightbox(index) {
+            activeIndex = index;
+            updateLightboxContent();
+
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            document.body.style.overflow = 'hidden'; // Stop page scroll
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+
+            document.body.style.overflow = 'auto'; // Restore page scroll
+        }
+
+        function updateLightboxContent() {
+            const photo = photosRegistry[activeIndex];
+            const mainImg = document.getElementById('lightbox-main-img');
+
+            // Soft image loading transition
+            mainImg.style.opacity = '0';
+            setTimeout(() => {
+                mainImg.src = photo.src;
+                mainImg.style.opacity = '1';
+            }, 100);
+
+            document.getElementById('lightbox-category-badge').innerText = photo.category.toUpperCase();
+            document.getElementById('lightbox-title').innerText = photo.title;
+            document.getElementById('lightbox-desc').innerText = photo.desc;
+
+            // Pre-filled WhatsApp inquiry message
+            const textString = encodeURIComponent(`Hi Happie Hub! I was looking at your beautiful gallery and fell in love with this space: "${photo.title}". Is it currently vacant or available for booking at Kondapur, Hyderabad?`);
+            document.getElementById('lightbox-wa-btn').href = `https://wa.me/916309587250?text=${textString}`;
+        }
+
+        // CAROUSEL NAVIGATORS
+        function prevSlide() {
+            let prevIndex = activeIndex - 1;
+            if (prevIndex < 0) prevIndex = photosRegistry.length - 1;
+            activeIndex = prevIndex;
+            updateLightboxContent();
+        }
+
+        document.getElementById('lightbox-main-img').onerror = function() {
+            this.src = "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80";
+        };
+
+        function nextSlide() {
+            let nextIndex = (activeIndex + 1) % photosRegistry.length;
+            activeIndex = nextIndex;
+            updateLightboxContent();
+        }
+
+        // Key shortcuts
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightbox-modal');
+            if (!modal.classList.contains('hidden')) {
+                if (e.key === 'ArrowLeft') prevSlide();
+                if (e.key === 'ArrowRight') nextSlide();
+                if (e.key === 'Escape') closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
